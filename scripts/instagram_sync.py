@@ -9,10 +9,10 @@ ACCOUNT_ID = os.environ.get("INSTAGRAM_ACCOUNT_ID")
 if not TOKEN or not ACCOUNT_ID:
     raise RuntimeError("Missing Instagram API credentials")
 
-url = f"https://graph.facebook.com/v24.0/{ACCOUNT_ID}/insights"
+url = f"https://graph.facebook.com/v27.0/{ACCOUNT_ID}/insights"
 
 params = {
-    "metric": "reach,views,accounts_engaged",
+    "metric": "reach",
     "period": "day",
     "access_token": TOKEN
 }
